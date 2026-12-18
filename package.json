@@ -1,0 +1,20 @@
+{
+  "name": "chefbox",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated Chefbox lunch ordering with Nextcloud PdQ availability gate",
+  "scripts": {
+    "ping": "node scripts/ping.mjs",
+    "order": "node scripts/order.mjs",
+    "watch": "node scripts/watch.mjs",
+    "probe": "node scripts/probe.mjs",
+    "calendar": "node scripts/calendar.mjs",
+    "status": "node scripts/status.mjs",
+    "validate": "node scripts/validate.mjs",
+    "sparkyfitness": "node scripts/sparkyfitness.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.65.2"
+  }
+}
